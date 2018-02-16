@@ -5,43 +5,64 @@
 
 ## Available Pages:
 
--   [How to Use CDP](How_to_Use_CDP)
-    -   [1. Discovering the microService
-        Contexts](1._Discovering_the_microService_Contexts)
+-   [Home](Home_730471851.html)
+    -   [01. Discovering the microService
+        Contexts](01.-Discovering-the-microService-Contexts_730473668.html)
 
     <!-- -->
 
-    -   [2. Designing microServices](2._Designing_microServices)
+    -   [02. Designing
+        microServices](02.-Designing-microServices_730473672.html)
 
     <!-- -->
 
-    -   [3. Choosing a Starter
-        Technology](3._Choosing_a_Starter_Technology)
+    -   [03. Choosing a Starter
+        Technology](03.-Choosing-a-Starter-Technology_730473676.html)
 
     <!-- -->
 
-    -   [4. Generating an Initial
-        Project](4._Generating_an_Initial_Project)
+    -   [04. Generating an Initial
+        Project](04.-Generating-an-Initial-Project_730473680.html)
 
     <!-- -->
 
-    -   [5. Determining a Branching Strategy for
-        Delivery](5._Determining_a_Branching_Strategy_for_Delivery)
+    -   [05. Determining a Branching Strategy for
+        Delivery](05.-Determining-a-Branching-Strategy-for-Delivery_730473683.html)
 
     <!-- -->
 
-    -   [6. Creating or Applying a Delivery
-        Workflow](6._Creating_or_Applying_a_Delivery_Workflow)
+    -   [06. Creating or Applying a Delivery
+        Workflow](06.-Creating-or-Applying-a-Delivery-Workflow_730473687.html)
 
     <!-- -->
 
-    -   [7. Determine Data Storage
-        Needs](7._Determine_Data_Storage_Needs)
+    -   [07. Determine Data Storage
+        Needs](07.-Determine-Data-Storage-Needs_730473691.html)
 
     <!-- -->
 
-    -   [8. Coding Your Service](8._Coding_Your_Service)
+    -   [08. Coding Your
+        Service](08.-Coding-Your-Service_730473638.html)
 
     <!-- -->
 
-    -   [9. Implementing Test Cases](9._Implementing_Test_Cases)
+    -   [09. Implementing Test
+        Cases](09.-Implementing-Test-Cases_730473595.html)
+
+    <!-- -->
+
+    -   [10. Pipeline Execution](10.-Pipeline-Execution_730473820.html)
+
+    <!-- -->
+
+    -   [11. Exposing Endpoints for Clients and
+        Users](11.-Exposing-Endpoints-for-Clients-and-Users_730473824.html)
+
+    <!-- -->
+
+    -   [12. Creating Environment and Location Specific
+        Configurations](12.-Creating-Environment-and-Location-Specific-Configurations_730473829.html)
+
+    <!-- -->
+
+    -   [13. Troubleshooting](13.-Troubleshooting_730473832.html)

@@ -1,31 +1,80 @@
-# How to Use CDP
+# Home
 
--   [1. Discovering the microService
-    Contexts](1._Discovering_the_microService_Contexts)
--   [2. Designing microServices](2._Designing_microServices)
--   [3. Choosing a Starter Technology](3._Choosing_a_Starter_Technology)
--   [4. Generating an Initial Project](4._Generating_an_Initial_Project)
--   [5. Determining a Branching Strategy for
-    Delivery](5._Determining_a_Branching_Strategy_for_Delivery)
--   [6. Creating or Applying a Delivery
-    Workflow](6._Creating_or_Applying_a_Delivery_Workflow)
--   [7. Determine Data Storage Needs](7._Determine_Data_Storage_Needs)
--   [8. Coding Your Service](8._Coding_Your_Service)
--   [9. Implementing Test Cases](9._Implementing_Test_Cases)
+-   [01. Discovering the microService
+    Contexts](01.-Discovering-the-microService-Contexts_730473668.html)
+-   [02. Designing
+    microServices](02.-Designing-microServices_730473672.html)
+-   [03. Choosing a Starter
+    Technology](03.-Choosing-a-Starter-Technology_730473676.html)
+-   [04. Generating an Initial
+    Project](04.-Generating-an-Initial-Project_730473680.html)
+-   [05. Determining a Branching Strategy for
+    Delivery](05.-Determining-a-Branching-Strategy-for-Delivery_730473683.html)
+-   [06. Creating or Applying a Delivery
+    Workflow](06.-Creating-or-Applying-a-Delivery-Workflow_730473687.html)
+-   [07. Determine Data Storage
+    Needs](07.-Determine-Data-Storage-Needs_730473691.html)
+-   [08. Coding Your Service](08.-Coding-Your-Service_730473638.html)
+-   [09. Implementing Test
+    Cases](09.-Implementing-Test-Cases_730473595.html)
+-   [10. Pipeline Execution](10.-Pipeline-Execution_730473820.html)
+-   [11. Exposing Endpoints for Clients and
+    Users](11.-Exposing-Endpoints-for-Clients-and-Users_730473824.html)
+-   [12. Creating Environment and Location Specific
+    Configurations](12.-Creating-Environment-and-Location-Specific-Configurations_730473829.html)
+-   [13. Troubleshooting](13.-Troubleshooting_730473832.html)
 
-## 10. Pipeline Execution
+**CDP (Continuous Deployment Platform)** is a framework and integration
+of many open-source tools and products to provide the complete
+development, construction, packaging, deployment, and monitoring of
+microServices.
 
-------------------------------------------------------------------------
+ 
 
-## 11. Exposing Endpoints for Clients and Users
+CDP is:
 
-------------------------------------------------------------------------
+An integration of multiple open-source products and tools, combined with
+AT&T developed tools, to provide:
 
-## 12. Creating Environment and Location Specific Configurations
+-   The ability to rapidly generate a new microService using templates.
+-   Standardized software development kits (SDK's) for specific
+    languages and capabilities, including:
+    -   Spring Boot for JAX-RS-based REST*ful* services
+    -   Camunda for modeled workflows
+-   Standard runtime management (Kubernetes) technologies for running
+    the microServices
+-   Build coordination and automation
+-   A Kubernetes-based runtime for managing deployments of these
+    Microservices.
+-   The tools and utilities needed to setup the Kubernetes-based runtime
+    on AIC, Amazon, and "bring your own" VMs and servers.
+-   Runtime integration with monitoring and logging operational systems.
+-   Security integration for ASPR compliance within AT&T.
+-   Intra/inter-cluster discovery, routing, and failover.
 
-------------------------------------------------------------------------
+ 
 
-## 13. Troubleshooting
+CDP is not:
+
+-   A cloud or cloud provider. It can utilize the cloud to host the
+    microServices, and even CDP itself, but it is not required.
+-   A business service. No business-specific capabilities are part of
+    the platform. You can implement business-specific capabilities as
+    microServices that are hosted on the platform.
+-   Just CI/CD. While a perfect target platform for implementing a CI/CD
+    pipeline, CDP includes template SDKs for building specific types of
+    microServices, pre-integrated runtimes for any application to build
+    microServices, and so forth.
+-   A mobile device platform. While a mobile device application can
+    utilize microServices hosted on an instance of CDP runtime, CDP
+    itself does not run on mobile devices.
+-   A customer premise device platform. While a customer-premise
+    device can utilize microServices hosted on an instance of CDP, CDP
+    itself does not run on-premise in the customer-facing device.
+-   A VNF (Virtual Network Facility) platform. ECOMP is the target VNF
+    platform for AT&T.
+
+ 
 
 ## Attachments:
 
