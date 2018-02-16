@@ -2281,7 +2281,7 @@ public class ExampleWebTestCase {
 
 #### Resources
 
--   -   -   <https://jwebunit.github.io/jwebunit/apidocs/index.html>
+-   -   -   [https://jwebunit.github.io/jwebunit/apidocs/index.html](index)
         -   <https://jwebunit.github.io/jwebunit/quickstart.html>
         -   <https://dzone.com/articles/web-testing-bdd-style-jwebunit?javalobby%2Ffrontpage(Javalobby%2FJavaZone>)
 
