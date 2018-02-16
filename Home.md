@@ -1,7 +1,7 @@
 # Home
 
 -   [01. Discovering the microService
-    Contexts](01. Discovering the microService Contexts.html)
+    Contexts](01. Discovering the microService Contexts)
 -   [02. Designing
     microServices](02. Designing microServices.html)
 -   [03. Choosing a Starter
