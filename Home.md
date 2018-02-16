@@ -1,28 +1,28 @@
 # Home
 
 -   [01. Discovering the microService
-    Contexts](01.-Discovering-the-microService-Contexts_730473668.html)
+    Contexts](01. Discovering the microService Contexts.html)
 -   [02. Designing
-    microServices](02.-Designing-microServices_730473672.html)
+    microServices](02. Designing microServices.html)
 -   [03. Choosing a Starter
-    Technology](03.-Choosing-a-Starter-Technology_730473676.html)
+    Technology](03. Choosing a Starter Technology.html)
 -   [04. Generating an Initial
-    Project](04.-Generating-an-Initial-Project_730473680.html)
+    Project](04. Generating an Initial Project.html)
 -   [05. Determining a Branching Strategy for
-    Delivery](05.-Determining-a-Branching-Strategy-for-Delivery_730473683.html)
+    Delivery](05. Determining a Branching Strategy for Delivery.html)
 -   [06. Creating or Applying a Delivery
-    Workflow](06.-Creating-or-Applying-a-Delivery-Workflow_730473687.html)
+    Workflow](06. Creating or Applying a Delivery Workflow.html)
 -   [07. Determine Data Storage
-    Needs](07.-Determine-Data-Storage-Needs_730473691.html)
--   [08. Coding Your Service](08.-Coding-Your-Service_730473638.html)
+    Needs](07. Determine Data Storage Needs.html)
+-   [08. Coding Your Service](08. Coding Your Service.html)
 -   [09. Implementing Test
-    Cases](09.-Implementing-Test-Cases_730473595.html)
--   [10. Pipeline Execution](10.-Pipeline-Execution_730473820.html)
+    Cases](09. Implementing Test Cases.html)
+-   [10. Pipeline Execution](10. Pipeline Execution.html)
 -   [11. Exposing Endpoints for Clients and
-    Users](11.-Exposing-Endpoints-for-Clients-and-Users_730473824.html)
+    Users](11. Exposing Endpoints for Clients and Users.html)
 -   [12. Creating Environment and Location Specific
-    Configurations](12.-Creating-Environment-and-Location-Specific-Configurations_730473829.html)
--   [13. Troubleshooting](13.-Troubleshooting_730473832.html)
+    Configurations](12. Creating Environment and Location Specific Configurations.html)
+-   [13. Troubleshooting](13. Troubleshooting.html)
 
 **CDP (Continuous Deployment Platform)** is a framework and integration
 of many open-source tools and products to provide the complete
