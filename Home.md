@@ -1,27 +1,17 @@
 # Home
 
--   [01. Discovering the microService
-    Contexts](01. Discovering the microService Contexts)
--   [02. Designing
-    microServices](02. Designing microServices.html)
--   [03. Choosing a Starter
-    Technology](03. Choosing a Starter Technology.html)
--   [04. Generating an Initial
-    Project](04. Generating an Initial Project.html)
--   [05. Determining a Branching Strategy for
-    Delivery](05. Determining a Branching Strategy for Delivery.html)
--   [06. Creating or Applying a Delivery
-    Workflow](06. Creating or Applying a Delivery Workflow.html)
--   [07. Determine Data Storage
-    Needs](07. Determine Data Storage Needs.html)
+-   [01. Discovering the microService Contexts](01. Discovering the microService Contexts)
+-   [02. Designing microServices](02. Designing microServices.html)
+-   [03. Choosing a Starter Technology](03. Choosing a Starter Technology.html)
+-   [04. Generating an Initial Project](04. Generating an Initial Project.html)
+-   [05. Determining a Branching Strategy for Delivery](05. Determining a Branching Strategy for Delivery.html)
+-   [06. Creating or Applying a Delivery Workflow](06. Creating or Applying a Delivery Workflow.html)
+-   [07. Determine Data Storage Needs](07. Determine Data Storage Needs.html)
 -   [08. Coding Your Service](08. Coding Your Service.html)
--   [09. Implementing Test
-    Cases](09. Implementing Test Cases.html)
+-   [09. Implementing Test Cases](09. Implementing Test Cases.html)
 -   [10. Pipeline Execution](10. Pipeline Execution.html)
--   [11. Exposing Endpoints for Clients and
-    Users](11. Exposing Endpoints for Clients and Users.html)
--   [12. Creating Environment and Location Specific
-    Configurations](12. Creating Environment and Location Specific Configurations.html)
+-   [11. Exposing Endpoints for Clients and Users](11. Exposing Endpoints for Clients and Users.html)
+-   [12. Creating Environment and Location Specific Configurations](12. Creating Environment and Location Specific Configurations.html)
 -   [13. Troubleshooting](13. Troubleshooting.html)
 
 **CDP (Continuous Deployment Platform)** is a framework and integration
